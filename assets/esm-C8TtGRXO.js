@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-BMmImiq8.js","./index-CE4NF_Kp.js","./index-COt2no78.css"])))=>i.map(i=>d[i]);
+import{a as e,i as t}from"./index-CE4NF_Kp.js";var n=t(`Media`,{web:()=>e(()=>import(`./web-BMmImiq8.js`).then(e=>new e.MediaWeb),__vite__mapDeps([0,1,2]),import.meta.url)});export{n as Media};

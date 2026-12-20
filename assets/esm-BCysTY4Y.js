@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-EQkXRX8i.js","./index-DpKt-1HV.js","./index-sljf2lwI.css"])))=>i.map(i=>d[i]);
-import{a as e,i as t}from"./index-DpKt-1HV.js";var n=t(`Media`,{web:()=>e(()=>import(`./web-EQkXRX8i.js`).then(e=>new e.MediaWeb),__vite__mapDeps([0,1,2]),import.meta.url)});export{n as Media};
